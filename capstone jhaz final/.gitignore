@@ -1,0 +1,15 @@
+# Compilación y binarios de Java
+*.class
+bin/
+
+# IDEs y Editores de código
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
